@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(source venv/bin/activate)",
+      "Bash(python3.12 -m venv /Users/ray/Desktop/project/AutoData/venv)",
+      "Bash(/Users/ray/Desktop/project/AutoData/venv/bin/pip install:*)",
+      "Read(//usr/local/bin/**)",
+      "Bash(/usr/local/bin/python3.10 -m venv /Users/ray/Desktop/project/AutoData/venv)",
+      "WebSearch",
+      "mcp__MiniMax__web_search"
+    ]
+  }
+}
